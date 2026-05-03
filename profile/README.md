@@ -14,7 +14,7 @@
 
 We are **Team Inference Engines** — finalists in the **Google Cloud Gen AI Academy APAC Edition Cohort 1 Hackathon**, hosted by [hack2skill](https://hack2skill.com). Out of thousands of teams across the Asia-Pacific region, our project **CareFlow** was selected into the **Top 100 Prototype Refinement** track.
 
-![CareFlow — From one doctor visit to continuous care](./assets/careflow-cover.png)
+[![CareFlow — From one doctor visit to continuous care](./assets/careflow-cover.png)](https://github.com/Inference-Engines/careflow)
 
 
 ## 🌎 Repositories
